@@ -11,7 +11,7 @@ const user: user = {
     id:1,
     username: "iprahim",
     password: "password123",  
-    email: "iprhim@example.com"
+    email: "iprahim@example.com"
  
 };
 
